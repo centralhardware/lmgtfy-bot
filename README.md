@@ -19,3 +19,7 @@ pushed to `ghcr.io/centralhardware/lmgtfy-bot`. Every 30 s it calls `getMe` and 
 | `CLICKHOUSE_URL` | no | Enables logging of every inline query to ClickHouse |
 | `CLICKHOUSE_USER`, `CLICKHOUSE_PASSWORD` | with `CLICKHOUSE_URL` | ClickHouse credentials |
 | `RUST_LOG` | no | Log level |
+
+## License
+
+AGPL-3.0, see [LICENSE](LICENSE).
